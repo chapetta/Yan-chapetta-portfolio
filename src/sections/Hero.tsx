@@ -61,7 +61,7 @@ export function Hero() {
             className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-semibold uppercase tracking-[0.4em] text-slate-300"
           >
             <Sparkles size={16} className="text-accent" />
-            full stack focado em produto
+            Análise de operações e indicadores
           </motion.span>
 
           <div className="space-y-6">
@@ -76,7 +76,7 @@ export function Hero() {
               variants={fadeIn("up", 0.04)}
               className="text-sm font-semibold uppercase tracking-[0.3em] text-slate-300 sm:text-base"
             >
-              Desenvolvedor Full Stack
+              Estudante de Ciência de Dados
             </motion.p>
 
             <motion.div
@@ -85,9 +85,9 @@ export function Hero() {
             >
               <Typewriter
                 phrases={[
-                  "React + TypeScript + Tailwind CSS",
-                  "Node.js + Prisma no back-end",
-                  "Projetos pessoais focados em performance",
+                  "Excel e Google Sheets",
+                  "SQL e Power BI",
+                  "Indicadores de produtividade e custos",
                   "Disponível para remoto e presencial",
                 ]}
                 className="font-medium text-white"
@@ -99,13 +99,7 @@ export function Hero() {
               variants={fadeIn("up", 0.12)}
               className="max-w-2xl text-pretty text-base leading-relaxed text-slate-300 sm:text-lg"
             >
-              Desenvolvedor Full Stack em formação, aplicando projetos reais para
-              aprimorar minha base técnica e criar interfaces performáticas.
-              Estudo diariamente para aprofundar meus conhecimentos em React e
-              Node, buscando unir prática e teoria em aplicações modernas. Com a
-              chegada da nova era da IA, estou direcionando meus estudos para
-              integrar inteligência artificial ao desenvolvimento web e me
-              alinhar às demandas do mercado.
+              Curso Ciência de Dados na Estácio e acompanho indicadores de produtividade como motorista de aplicativo. Uso Excel, SQL e Power BI para organizar informações e analisar as diferenças entre os turnos.
             </motion.p>
           </div>
 
@@ -186,7 +180,7 @@ export function Hero() {
               Principais stacks
             </p>
             <p className="mt-3 text-2xl font-semibold text-white">
-              Aplicações full stack modernas para projetos reais
+              Experiência anterior em desenvolvimento web
             </p>
             <motion.div
               variants={fadeIn("up", 0.1)}

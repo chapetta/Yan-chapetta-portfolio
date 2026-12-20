@@ -36,7 +36,7 @@ export const heroMetrics: Metric[] = [
   {
     label: "Disponibilidade",
     value: "Imediata",
-    caption: "Disponível para vagas Front-End, Back-End e Full Stack.",
+    caption: "Estágio ou vaga júnior em Dados, BI e planejamento.",
   },
 ];
 
@@ -74,19 +74,11 @@ export const heroStack: StackItem[] = [
 ];
 
 export const aboutParagraphs = [
-  "Sou desenvolvedor Full Stack do Rio de Janeiro, especializado em React, TypeScript, Tailwind CSS, Node.js e banco de dados. Tenho como foco criar interfaces funcionais, fluidas e com microinterações que elevam a experiência do usuário, sempre com atenção à performance e à clareza do código.",
-
-  "Atuo com uma abordagem centrada em produto e experiência: entendo a importância de entregar valor real para o usuário final e de manter um código bem estruturado para facilitar a escalabilidade. Em todos os meus projetos, busco aplicar boas práticas como componentização, tipagem estática, arquitetura limpa e integração contínua.",
-
-  "Me formei em Desenvolvimento Web Full Stack pela Trybe e aprofundei meus conhecimentos com bootcamps e imersões como o DevQuest. Essa formação me permitiu transitar com segurança entre front-end, back-end e lógica de produto. Também tenho background em Marketing, o que reforça minha visão voltada à comunicação clara e ao entendimento de negócio.",
-
-  "Durante a formação e em projetos autorais, participei ativamente de squads ágeis (Scrum/Kanban), utilizando ferramentas como Jira, Notion e GitHub Projects para planejamento, acompanhamento de tarefas e colaboração contínua.",
-
-  "Entre os projetos desenvolvidos, destaco:\n- ChapaWallet – uma carteira digital com autenticação segura, integração com APIs e foco em responsividade mobile-first.\n- ChapettaStore – um e-commerce funcional com listagem de produtos integrados à FakeStore API, filtros por categoria, página de detalhes do produto, checkout completo e finalização de compra. Desenvolvido com Context API, Tailwind CSS e UI moderna usando Shadcn.",
-
-  "Este portfólio foi inteiramente desenvolvido com o auxílio da IA Codex, desde a estrutura inicial até ajustes de layout e refatoração de código. Utilizei a IA de forma estratégica para acelerar decisões técnicas e garantir consistência visual, o que reflete minha disposição em adotar ferramentas modernas no meu fluxo de trabalho.",
-
-  "Atualmente, estou aprofundando meus conhecimentos em React avançado e estudando Inteligência Artificial aplicada ao desenvolvimento web, com foco em acompanhar as tendências do mercado e incorporar soluções modernas aos meus projetos.",
+  "Curso Ciência de Dados na Estácio. Investigo indicadores de operações, produtividade e custos.",
+  "Como motorista de aplicativo, criei um controle com Google Forms e Sheets para comparar o desempenho dos turnos.",
+  "Uso Excel e SQL e estudo Power Query, modelagem de dados e Power BI.",
+  "Minha formação anterior em desenvolvimento web na Trybe me deu prática com Git, programação e APIs.",
+  "Procuro estágio ou posição júnior em Dados, BI e planejamento no Rio de Janeiro, em São Paulo ou remotamente no Brasil.",
 ];
 
 export const softSkillHighlights: string[] = [
@@ -526,4 +518,4 @@ export const certificates: Certificate[] = [
   },
 ];
 
-export const resumeUrl = "/Yan-Chapetta-CV-Full-Stack.pdf";
+export const resumeUrl = "/Yan_Chapetta_Dados_BI.pdf";

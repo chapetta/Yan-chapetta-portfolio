@@ -1,78 +1,20 @@
-# Yan Chapetta — Portfólio
+# Yan Chapetta · Dados e BI
 
-Portfólio profissional desenvolvido em React + TypeScript para apresentar o trabalho de **Yan Chapetta**, com foco em animações fluidas, layout responsivo em dark mode e storytelling visual inspirado no motion design do vídeo [DIWHEBatL2E](https://www.instagram.com/p/DIWHEBatL2E/).
+[Visitar o portfólio](https://yan-chapetta-portfolio.vercel.app/) · [Estudo de mobilidade](https://github.com/chapetta/rentabilidade-uber-99) · [Currículo público](public/Yan_Chapetta_Dados_BI.pdf)
 
-## ✨ Destaques
+O destaque é uma pergunta que surgiu no meu trabalho como motorista. O turno com mais corridas também rende mais por hora? O leitor pode alternar entre dois recortes, abrir o método e conferir o resultado em SQL. Os estudos de MySQL e Python aparecem a seguir. O desenvolvimento web integra a seção de formação.
 
-- **Hero animado** com efeito de digitação, fundo com parallax sutil e CTA duplo (projetos + download de CV).
-- **Sobre mim** inspirado nas informações públicas do [GitHub](https://github.com/chapetta) e descrições do LinkedIn de Yan Chapetta.
-- **Projetos em destaque** com cards animados, tech badges, links para repositório e demos reais.
-- **Grade de habilidades** com ícones oficiais, níveis de domínio visualizados e trilha complementar de estudos.
-- **Feedbacks placeholder** para depoimentos e seções categorizadas de projetos (Desafios, Pessoais, Profissionais).
-- **Botão de WhatsApp flutuante** sempre visível, com animação discreta e acessível.
-- **Contato por WhatsApp** com botão pulsante pronto para abrir conversa direta.
+![Capa do portfólio de Yan Chapetta](public/preview-dados.png)
 
-## 🛠️ Stack Principal
+## Como executar
 
-- [React 19](https://react.dev/)
-- [TypeScript](https://www.typescriptlang.org/)
-- [Vite](https://vite.dev/)
-- [Tailwind CSS 4](https://tailwindcss.com/)
-- [Framer Motion](https://www.framer.com/motion/)
-- [lucide-react](https://lucide.dev/) + [clsx](https://github.com/lukeed/clsx)
+Use Node.js compatível com Vite 7 e o arquivo de dependências do projeto. Rode `npm ci` e depois `npm run dev`. Para conferir a versão de produção, use `npm run build` e `npm run preview`.
 
-## 📂 Estrutura de pastas
+## Onde atualizar
 
-```
-src/
-├── assets/           # Ícones e mídias auxiliares
-├── components/       # Componentes reutilizáveis (nav, cards, UI)
-├── sections/         # Seções da página (Hero, Sobre, Projetos, etc.)
-├── styles/           # Estilos globais e tokens utilitários
-├── types/            # Tipagens compartilhadas
-├── utils/            # Conteúdos estáticos e helpers de animação
-├── App.tsx           # Entry point da aplicação
-└── main.tsx          # Bootstrap do React + estilos globais
-```
+- [Página inicial](index.html) com conteúdo em HTML para leitura mesmo antes do carregamento do JavaScript.
+- [Estilos responsivos](src/portfolio.css) e [comparação de turnos](src/turnos.js). O gráfico inicial e a tabela com os dois turnos estão no HTML.
+- [Consulta de conferência](public/comparar_turnos.sql) e [relatório de uma página](public/Receita_por_hora.pdf). As cópias deste repositório e do estudo de mobilidade correspondem ao mesmo recorte.
+- [Currículo](public/Yan_Chapetta_Dados_BI.pdf), [imagem de compartilhamento](public/preview-dados.png) e [manifesto](public/manifest.json).
 
-## 🚀 Como rodar o projeto
-
-> Pré-requisitos: Node.js 18+, npm 9+.
-
-```bash
-# Instale as dependências
-npm install
-
-# Ambiente de desenvolvimento com HMR
-npm run dev
-
-# Build de produção
-npm run build
-
-# Preview do build
-npm run preview
-```
-
-## 📌 Conteúdo dinâmico
-
-- **Sobre mim**: resumo adaptado do que Yan compartilha publicamente em seu GitHub e LinkedIn (foco em React/TypeScript, Node/Prisma, automações e experiência com design).
-- **Projetos**: dados reais dos repositórios públicos `chapetta-wallet`, `todoList-app`, `code-beats` e `movieflix-api`.
-- **WhatsApp**: link configurado como placeholder (`https://wa.me/5599999999999`). Atualize para o número oficial antes do deploy.
-- **Currículo**: arquivo `public/yan-chapetta-cv.pdf` é um placeholder. Substitua pelo PDF definitivo.
-
-## 🧪 Boas práticas aplicadas
-
-- Componentização com tipagens fortes (`src/types`).
-- Variantes reutilizáveis de animação (`src/utils/motion`).
-- Dados centralizados em `src/utils/content.ts` para facilitar manutenção.
-- Layout responsivo, tema dark e microinterações inspiradas em motion design (Framer Motion com `whileInView`).
-- Botão flutuante do WhatsApp com animação spring e acessibilidade (`aria-label`).
-- Build validado com `npm run build`.
-
-## 📄 Licença e créditos
-
-Projeto criado como showcase pessoal. As imagens e descrições dos projetos pertencem a Yan Chapetta.
-
----
-
-Caso queira adaptar o conteúdo para outro profissional, basta atualizar `src/utils/content.ts` e as referências de contato. Bons deploys! 🚀
+A página atual usa HTML, CSS e JavaScript com Vite. Os componentes React da versão anterior continuam no repositório como referência. Para atualizar os números, confira o SQL, revise os dois recortes do gráfico, a tabela, os textos e os PDFs. Mantenha os registros individuais fora dos arquivos públicos.

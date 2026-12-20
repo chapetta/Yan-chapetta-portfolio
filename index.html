@@ -1,28 +1,116 @@
 <!doctype html>
-<html lang="pt-BR" class="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Portfólio de Yan Chapetta — Desenvolvedor Full Stack focado em React, TypeScript, animações e experiências digitais com alto impacto."
-    />
-    <meta property="og:title" content="Yan Chapetta · Desenvolvedor Full Stack" />
-    <meta
-      property="og:description"
-      content="Projetos, habilidades e depoimentos que demonstram a jornada de Yan Chapetta construindo produtos digitais modernos."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://yan-chapetta-portfolio.vercel.app/" />
-    <meta property="og:image" content="https://avatars.githubusercontent.com/u/94490282?v=4" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#0b1120" />
-    <link rel="manifest" href="/manifest.json" />
-    <title>Yan Chapetta · Desenvolvedor Full Stack</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yan Chapetta · Análise de Dados e BI</title>
+  <meta name="description" content="Portfólio de Yan Chapetta. Indicadores operacionais da Uber e da 99, análise por turno, estudos de SQL e Python e currículo de Dados e BI.">
+  <meta name="theme-color" content="#102f32">
+  <meta property="og:title" content="Yan Chapetta · Análise de Dados e BI">
+  <meta property="og:description" content="Em qual turno a receita por hora é maior? Explore a análise de mobilidade, veja o método e confira as consultas SQL.">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yan-chapetta-portfolio.vercel.app/">
+  <meta property="og:image" content="https://yan-chapetta-portfolio.vercel.app/preview-dados.png">
+  <meta property="og:image:alt" content="Yan Chapetta, análise de dados e indicadores. Comparação de turnos da Uber e 99.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/yc.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/src/portfolio.css">
+</head>
+<body id="inicio">
+<a class="skip" href="#analise">Ir para a análise</a>
+<header class="wrap">
+  <nav aria-label="Navegação principal">
+    <a class="brand" href="#inicio">
+      <img class="avatar" src="/src/assets/yan-chapetta.jpeg" alt="" width="53" height="53">
+      <span>Yan Chapetta<small>Análise de Dados e BI</small></span>
+    </a>
+    <div class="menu">
+      <a href="#analise">Uber e 99</a>
+      <a href="#estudos">SQL e Python</a>
+      <a href="#sobre">Formação</a>
+      <a href="#contato">Contato</a>
+      <a class="cv" href="/Yan_Chapetta_Dados_BI.pdf" download>Currículo ↓</a>
+    </div>
+  </nav>
+</header>
+<main class="wrap">
+<section class="intro" aria-label="Apresentação">
+  <div>
+    <p class="kicker">Dados e BI　/　Rio de Janeiro</p>
+    <h1>Em qual <em>turno</em> a receita por hora é maior?</h1>
+  </div>
+  <div class="bio">
+    <p>Sou <strong>Yan Chapetta</strong>, estudante de Ciência de Dados na Estácio e motorista de aplicativo. Comecei a registrar minhas viagens para decidir como distribuir as horas de trabalho.</p>
+    <p>Busco estágio ou posição júnior em Dados, BI e planejamento. Trabalho com Excel, Google Sheets e SQL e estou aprofundando meus conhecimentos em Power BI.</p>
+    <div class="ctas">
+      <a class="btn" href="#analise">Explorar a análise ↓</a>
+      <a href="https://www.linkedin.com/in/yan-chapetta/">LinkedIn ↗</a>
+      <a href="https://github.com/chapetta">GitHub ↗</a>
+    </div>
+  </div>
+</section>
+<section class="work" id="analise">
+<div class="flex"><div class="kicker">Projeto pessoal　/　Uber e 99</div><div class="time">29 out. a 19 dez. de 2026 · 68 turnos registrados</div></div>
+<div class="study"><article class="insight"><h2>Mais corridas no total, menos receita por hora.</h2>
+<p>Nos 23 dias em que trabalhei nos dois períodos, fiz <strong>215 corridas pela manhã e 207 à tarde ou à noite</strong>. De manhã trabalhei 14 horas e 45 minutos a mais para realizar aquelas oito viagens extras.</p>
+<p>De manhã, o valor médio por corrida foi 6,5% maior. Ainda assim, a receita por hora ficou <strong>4,0% menor</strong>. Antes de mudar a escala, eu compararia o resultado por hora depois do combustível e do aluguel.</p>
+<div class="ctas dl"><a href="/Receita_por_hora.pdf" download="Yan_Chapetta_Analise_de_Turnos.pdf">Resumo em PDF ↓</a><a href="/comparar_turnos.sql" download="comparar_turnos.sql">Consulta SQL ↓</a><a href="https://github.com/chapetta/rentabilidade-uber-99">Ver no GitHub ↗</a></div>
+</article>
+<div role="group" class="chart" aria-labelledby="heading-chart">
+<h3 id="heading-chart">Manhã em relação à tarde/noite</h3><p>Alterne entre os dias com os dois períodos e todos os turnos válidos.</p>
+<div class="tabs" role="group" aria-label="Recorte dos dados"><button type="button" id="pareados" aria-pressed="true">Mesmos dias</button><button type="button" id="geral" aria-pressed="false">Todos os turnos válidos</button></div>
+<div class="axis"><span>Menor pela manhã</span><span>Maior pela manhã</span></div>
+<div class="plot" id="plot">
+<div>Corridas por hora</div><div class="mark"><span style="width:30.625%"><b>−9,8%</b></span></div>
+<div>Valor por corrida</div><div class="mark"><span class="pos" style="width:20.3125%"><b>+6,5%</b></span></div>
+<div><strong>Receita por hora</strong></div><div class="mark"><span style="width:12.5%"><b>−4,0%</b></span></div></div>
+<div aria-live="polite"><p class="note" id="counts">23 dias · 46 turnos · 422 corridas</p><p id="why">Nos mesmos dias, o valor maior por corrida não compensou a redução nas corridas por hora.</p></div>
+</div></div>
+<details class="method"><summary>Como os indicadores foram calculados</summary>
+<p>Registrei os turnos no Google Forms e organizei a base no Google Sheets. Quatro turnos com horários estimados ficaram fora da comparação. Entre as 64 observações restantes, 46 pertencem a dias com os dois turnos. Os grupos se sobrepõem. A tabela a seguir mostra o recorte com os dois turnos.</p>
+<table><thead><tr><th>Mesmos 23 dias</th><th>Corridas</th><th>Horas</th><th>Corridas/h</th></tr></thead><tbody><tr><td>Manhã</td><td>215</td><td>112h02</td><td>1,92</td></tr><tr><td>Tarde/noite</td><td>207</td><td>97h17</td><td>2,13</td></tr></tbody></table>
+<p>A manhã inclui os turnos iniciados antes das 12h. A receita por hora é a soma dos ganhos registrados nos aplicativos dividida pela soma das horas de cada grupo. A comparação divide a taxa da manhã pela da tarde/noite e subtrai 1. Despesas e extras externos ficam fora do indicador.</p>
+<p>É uma análise descritiva de um único motorista. Escolher os mesmos dias ajuda a reduzir a influência do calendário. O recorte não permite separar trânsito, espera, promoções ou perfil das viagens. Os valores monetários foram substituídos por índices na consulta para preservar a privacidade.</p>
+<p>A coleta é pessoal. A comparação, o SQL de conferência e a apresentação tiveram apoio de IA. <a href="https://github.com/chapetta/rentabilidade-uber-99/blob/main/docs/log_limpeza.md">Ver regras de seleção</a>.</p>
+</details>
+</section>
+<section class="labs" id="estudos"><h2>Estudos de SQL e Python</h2><div class="examples">
+<article><div class="caption">MySQL　/　Northwind</div><h3>Consultas de pedidos e produtos</h3><p>Uma coleção de 27 exercícios de estudo. Em um deles, combino fornecedor e status para localizar ordens de compra. O arquivo de referência permite conferir a estrutura das tabelas.</p><a href="https://github.com/chapetta/Projeto-All-For-One/blob/main/desafio18.sql">Ver uma consulta ↗</a> · <a href="https://github.com/chapetta/Projeto-All-For-One">Todos os exercícios ↗</a></article>
+<article><div class="caption">Python　/　Job Insights</div><h3>Organização de vagas em CSV</h3><p>Leitura de anúncios em CSV, identificação de tipos de contrato e filtragem de vagas. O objetivo do exercício foi transformar uma lista de registros em informações consultáveis.</p><a href="https://github.com/chapetta/Projeto_Job_Insights/blob/main/src/insights/jobs.py">Ver as funções ↗</a> · <a href="https://github.com/chapetta/Projeto_Job_Insights">Ver projeto ↗</a></article>
+</div></section>
+<section id="sobre" class="details" aria-label="Formação e conhecimentos">
+  <div>
+    <h2>Formação e prática</h2>
+    <p>Curso o tecnólogo em Ciência de Dados na Estácio, com conclusão prevista para 2029. Também estudo Análise de Dados na Hashtag Treinamentos.</p>
+    <p>Durante a formação em desenvolvimento web na Trybe, pratiquei lógica, Git, APIs e bancos de dados.</p>
+    <a href="https://portalhashtag.com/certificado-hashtag/1723059282002x994071378982338600">Certificado de SQL ↗</a> · <a href="https://www.credential.net/591d2007-ed00-4875-b1d5-bc04ef82a35a#acc.wIsXpOJh">Formação na Trybe ↗</a>
+    <details>
+      <summary>Projetos anteriores de desenvolvimento web</summary>
+      <p><a href="https://github.com/chapetta/chapetta-wallet">ChapsWallet</a> · <a href="https://github.com/chapetta/todoList-app">Todo App</a> · <a href="https://github.com/chapetta/chapetta-store">ChapettaStore</a></p>
+    </details>
+  </div>
+  <dl class="list">
+    <div><dt>Excel e Google Sheets</dt><dd>Validação de registros, tabelas dinâmicas, PROCX e SOMASES para conferir e resumir dados.</dd></div>
+    <div><dt>SQL e Python</dt><dd>Filtros, junções e agrupamentos em SQL. Leitura de arquivos CSV e seleção de registros em Python.</dd></div>
+    <div><dt>Power BI e Power Query</dt><dd>Importação, tratamento e relatórios simples. Estou estudando relacionamentos entre tabelas e medidas DAX.</dd></div>
+  </dl>
+</section>
+</main>
+<footer id="contato">
+  <div class="wrap flex">
+    <div>
+      <h3>Contato profissional</h3>
+      <p>Rio de Janeiro · Remoto no Brasil · Mudança para São Paulo mediante contratação</p>
+    </div>
+    <div class="ctas">
+      <a href="https://www.linkedin.com/in/yan-chapetta/">LinkedIn ↗</a>
+      <a href="https://github.com/chapetta">GitHub ↗</a>
+      <a href="/Yan_Chapetta_Dados_BI.pdf" download>Currículo em PDF ↓</a>
+    </div>
+  </div>
+</footer>
+<script type="module" src="/src/turnos.js"></script>
+</body>
 </html>
